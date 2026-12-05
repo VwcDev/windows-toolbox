@@ -1,0 +1,25 @@
+# winget IDs, one per line. find more with: winget search <name>
+
+# core
+Git.Git
+Microsoft.WindowsTerminal
+Microsoft.PowerShell
+7zip.7zip
+
+# editors
+Microsoft.VisualStudioCode
+Notepad++.Notepad++
+
+# runtimes
+OpenJS.NodeJS.LTS
+Python.Python.3.12
+Microsoft.DotNet.SDK.8
+
+# tools
+GitHub.cli
+Postman.Postman
+HeidiSQL.HeidiSQL
+WinSCP.WinSCP
+
+# fivem
+# Cfx.re has no winget package - use fivem-server-tools/update-artifacts.bat
